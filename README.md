@@ -36,7 +36,7 @@
   <li>🎓 Computer Science & AI student at the University of Wollongong in Dubai, graduating Dec 2027</li>
   <li>🛠 I build Python backends (FastAPI, Docker, nginx) and LLM agents that mix cloud and local models</li>
   <li>🚀 Running a creator platform in production that I maintain end to end</li>
-  <li>📚 Currently: NeetCode 150, SQL and PostgreSQL, a data project on Dubai real-estate open data</li>
+  <li>📚 Currently: NeetCode 150, SQL and PostgreSQL, and <a href="https://github.com/CrazyFFester/dubai-property-analytics">Dubai Property Analytics</a> (DLD open data → PostgreSQL)</li>
   <li>🌐 Portfolio: <a href="https://emir.crazhub.com">emir.crazhub.com</a></li>
 </ul>
 
@@ -71,10 +71,12 @@
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| [**Dubai Property Analytics**](https://github.com/CrazyFFester/dubai-property-analytics) | *In progress.* Data pipeline for Dubai real-estate transactions from DLD Open Data: CSV → validated records → PostgreSQL → SQL analysis, then EDA and price modeling | `Python` `PostgreSQL` `psycopg` `pytest` `uv` |
+| [**CrazHub**](https://sanloren.crazhub.com) | Creator platform in production: FastAPI service aggregating Telegram, YouTube, Twitch and SoundCloud content, Telegram mini app, admin panel | `Python` `FastAPI` `Docker` `nginx` |
 | [**ETM Smart Theme Recommender**](https://github.com/CrazyFFester/etm-smart-theme-recommender) | University team project for ETM EVENTS: ResNet50 transfer-learning model that matches a client's mood board to an event theme (86% top-1, 96% top-2) | `Python` `TensorFlow` `Gradio` |
+| [**Intelligent Pathfinding**](https://github.com/CrazyFFester/Intelligent-Pathfinding-with-Dijkstra-and-A-star) | University AI project: grid agent with terrain costs and moving obstacles; compares Dijkstra, A* (four heuristics), Greedy Best-First and Weighted A*, with an interactive visualiser | `Python` `pygame` `pytest` |
 | [**K&R Solutions & Notes**](https://github.com/CrazyFFester/Solutions-and-Notes-for-The-C-Programming-Language-2nd-edition) | Full set of solutions and notes for *The C Programming Language, 2nd ed.* | `C` |
 | [**Internship Management Website**](https://github.com/CrazyFFester/Internship-Management-Website) | Web app that helps students find and track internships | `JavaScript` |
-| [**2D Platformer**](https://github.com/CrazyFFester/2d-platformer) | Unity platformer with custom movement and enemy spawning | `C#` `Unity` |
 
 </div>
 
@@ -96,7 +98,7 @@
 <h3 align="center">💻 Languages and Tools</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,fastapi,sqlite,mysql,docker,nginx,cloudflare,tensorflow,pytorch,sklearn,linux,arch,git,neovim&perline=9" alt="stack"/>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,fastapi,postgres,sqlite,mysql,docker,nginx,cloudflare,tensorflow,pytorch,sklearn,linux,arch,git,neovim&perline=9" alt="stack"/>
 </p>
 
 ---
