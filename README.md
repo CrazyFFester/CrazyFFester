@@ -71,7 +71,7 @@
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| [**Dubai Property Analytics**](https://github.com/CrazyFFester/dubai-property-analytics) | *In progress.* Data pipeline for Dubai real-estate transactions from DLD Open Data: CSV → validated records → PostgreSQL → SQL analysis, then EDA and price modeling | `Python` `PostgreSQL` `psycopg` `pytest` `uv` |
+| [**Dubai Property Analytics**](https://github.com/CrazyFFester/dubai-property-analytics) | ETL pipeline for Dubai real-estate transactions from DLD Open Data: CSV → validated records → PostgreSQL → SQL analytics (12,015 deals/month, CI). Next: EDA and price modeling | `Python` `PostgreSQL` `psycopg` `pytest` `GitHub Actions` |
 | [**CrazHub**](https://sanloren.crazhub.com) | Creator platform in production: FastAPI service aggregating Telegram, YouTube, Twitch and SoundCloud content, Telegram mini app, admin panel | `Python` `FastAPI` `Docker` `nginx` |
 | [**ETM Smart Theme Recommender**](https://github.com/CrazyFFester/etm-smart-theme-recommender) | University team project for ETM EVENTS: ResNet50 transfer-learning model that matches a client's mood board to an event theme (86% top-1, 96% top-2) | `Python` `TensorFlow` `Gradio` |
 | [**Intelligent Pathfinding**](https://github.com/CrazyFFester/Intelligent-Pathfinding-with-Dijkstra-and-A-star) | University AI project: grid agent with terrain costs and moving obstacles; compares Dijkstra, A* (four heuristics), Greedy Best-First and Weighted A*, with an interactive visualiser | `Python` `pygame` `pytest` |
